@@ -1,0 +1,2 @@
+-- Seed data is intentionally minimal for this project.
+-- Use Supabase Studio or app flows to create test users and entries locally.
