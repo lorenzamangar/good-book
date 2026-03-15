@@ -1,5 +1,5 @@
 import { createContext, useState, useEffect } from 'react'
-import { supabase } from '@/lib/supabase'
+import { supabase } from './supabase.js'
 
 export const AuthContext = createContext()
 

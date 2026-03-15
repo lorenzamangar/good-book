@@ -1,7 +1,7 @@
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import { Toaster } from 'react-hot-toast'
 
-import RootLayout from '@/components/layout/RootLayout'
+import RootLayout from './RootLayout.jsx'
 import ProtectedRoute from '@/components/layout/ProtectedRoute'
 import Landing from '@/pages/Landing'
 import Login from '@/pages/Login'
